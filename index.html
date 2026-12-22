@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이홍직 포트폴리오</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#121a2b,#e8ecf6);--soft:light-dark(#566079,#a3adc4);--line:light-dark(#e3e7ef,#1c2a4f);--panel:light-dark(#f4f6fa,#0d1a3c);--navy:#0b1f4b;--accent:#e0115f;--sans:"Red Hat Text","Pretendard",system-ui,sans-serif;--head:"Red Hat Display","Pretendard",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--sans);overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);margin:0;line-height:1.15}
+h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.01em}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);max-width:640px;margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid #1d3570}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:0 max(5vw,16px);height:60px;max-width:none}
+nav .me{font-family:var(--head);font-weight:700;text-decoration:none;margin-right:auto;font-size:18px}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{text-decoration:none;padding:10px 12px;border-radius:8px;color:#c9d3ea;font-size:15px;white-space:nowrap}
+nav .links a:hover{color:#fff;background:#16306a}
+</style>
+<nav aria-label="섹션 이동">
+  <div class="wrap">
+    <a class="me" href="#top">이홍직</a>
+    <div class="links">
+      <a href="#about">About me</a><a href="#skills">Skills</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+#top{background:var(--navy);color:#fff;padding-block:clamp(40px,6vw,88px) clamp(48px,6vw,96px)}
+#top .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.role{display:inline-block;color:#ffd1e1;font-weight:600;font-size:15px;margin-bottom:18px}
+#top h1{font-size:clamp(38px,5.4vw,52px);line-height:1.08;letter-spacing:-.015em}
+#top p{color:#c9d3ea;font-size:17px;max-width:520px;margin:20px 0 0}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.facts li{border:1px solid #2a4483;border-radius:999px;padding:6px 14px;font-size:14px;color:#dfe6f6}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px;border:1px solid transparent;cursor:pointer;font-family:var(--sans)}
+.btn.main{background:var(--accent);color:#fff}
+.btn.main:hover{background:#c00e51}
+.btn.ghost{border-color:#3a5596;color:#fff;background:transparent}
+.btn.ghost:hover{background:#16306a}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:860px){#top .wrap{grid-template-columns:minmax(0,1fr)}.art{order:-1;max-width:560px}}
+</style>
+<header id="top">
+  <div class="wrap">
+    <div>
+      <span class="role">풀스택 신입 개발자</span>
+      <h1>버튼 하나 뒤의 흐름까지 챙기는 개발자, 이홍직입니다</h1>
+      <p>화면에서 출발한 요청이 서버와 DB를 거쳐 돌아올 때까지, 중간에 응답이 끊겨도 데이터가 맞게 남도록 만드는 일을 좋아합니다. 최근에는 팀 프로젝트에서 주문과 결제를 맡았습니다.</p>
+      <ul class="facts">
+        <li>Java · Spring Boot · React</li>
+        <li>정보처리기사 · SQLD</li>
+        <li>KH정보교육원 풀스택 과정</li>
+      </ul>
+      <div class="cta">
+        <a class="btn main" href="#portfolio">프로젝트 보기</a>
+        <a class="btn ghost" href="#contact">연락하기</a>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 560 440">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173678"/><stop offset="1" stop-color="#0e275c"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7ecf7"/></linearGradient>
+          <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b4c95"/><stop offset="1" stop-color="#1b3672"/></linearGradient>
+        </defs>
+        <!-- 뒤쪽 격자 -->
+        <g stroke="#16306a" stroke-width="1">
+          <path d="M0 80H560M0 160H560M0 240H560M0 320H560M0 400H560M80 0V440M160 0V440M240 0V440M320 0V440M400 0V440M480 0V440"/>
+        </g>
+        <!-- 연결선 -->
+        <path d="M268 178 C 330 178, 330 120, 384 120" fill="none" stroke="#e0115f" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <path d="M444 196 V 262" fill="none" stroke="#8fb0ff" stroke-width="2.5" stroke-dasharray="6 6"/>
+        <circle cx="384" cy="120" r="5" fill="#e0115f"/>
+        <!-- 브라우저 창 -->
+        <ellipse cx="150" cy="388" rx="128" ry="12" fill="#081a40"/>
+        <rect x="26" y="52" width="244" height="320" rx="14" fill="url(#g2)"/>
+        <rect x="26" y="52" width="244" height="34" rx="14" fill="#dbe3f3"/>
+        <rect x="26" y="72" width="244" height="14" fill="#dbe3f3"/>
+        <circle cx="46" cy="69" r="5" fill="#e0115f"/><circle cx="62" cy="69" r="5" fill="#b9c5de"/><circle cx="78" cy="69" r="5" fill="#b9c5de"/>
+        <rect x="96" y="62" width="150" height="14" rx="7" fill="#fff"/>
+        <text x="46" y="118" font-size="13" font-weight="700" fill="#0b1f4b" font-family="Pretendard, sans-serif">주문서 · 결제</text>
+        <rect x="46" y="132" width="204" height="40" rx="8" fill="#f1f4fa"/>
+        <rect x="58" y="144" width="22" height="16" rx="4" fill="#ffd5a8"/>
+        <rect x="88" y="145" width="86" height="6" rx="3" fill="#9aa6c1"/><rect x="88" y="155" width="52" height="5" rx="2.5" fill="#c6cfe2"/>
+        <rect x="46" y="180" width="204" height="40" rx="8" fill="#f1f4fa"/>
+        <rect x="58" y="192" width="22" height="16" rx="4" fill="#cfe5c7"/>
+        <rect x="88" y="193" width="70" height="6" rx="3" fill="#9aa6c1"/><rect x="88" y="203" width="44" height="5" rx="2.5" fill="#c6cfe2"/>
+        <line x1="46" y1="240" x2="250" y2="240" stroke="#dde3ef"/>
+        <text x="46" y="266" font-size="11" fill="#566079" font-family="Pretendard, sans-serif">총 결제금액</text>
+        <text x="250" y="268" font-size="17" font-weight="700" fill="#0b1f4b" text-anchor="end" font-family="Red Hat Display, Pretendard, sans-serif">45,696원</text>
+        <rect x="46" y="292" width="204" height="44" rx="10" fill="#e0115f"/>
+        <rect x="46" y="314" width="204" height="22" rx="10" fill="#c00e51"/>
+        <rect x="46" y="292" width="204" height="30" rx="10" fill="#e0115f"/>
+        <text x="148" y="319" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Pretendard, sans-serif">결제하기</text>
+        <!-- 서버 -->
+        <ellipse cx="444" cy="208" rx="74" ry="9" fill="#081a40"/>
+        <g>
+          <rect x="386" y="94" width="116" height="102" rx="10" fill="url(#g3)"/>
+          <rect x="386" y="94" width="116" height="8" rx="4" fill="#4a6cb8"/>
+          <rect x="398" y="112" width="92" height="20" rx="5" fill="#13295e"/>
+          <rect x="398" y="140" width="92" height="20" rx="5" fill="#13295e"/>
+          <rect x="398" y="168" width="92" height="20" rx="5" fill="#13295e"/>
+          <circle cx="410" cy="122" r="3.5" fill="#7dffb2"/><circle cx="410" cy="150" r="3.5" fill="#7dffb2"/><circle cx="410" cy="178" r="3.5" fill="#ffcf5c"/>
+          <rect x="422" y="119" width="54" height="5" rx="2.5" fill="#2e4c91"/><rect x="422" y="147" width="40" height="5" rx="2.5" fill="#2e4c91"/><rect x="422" y="175" width="48" height="5" rx="2.5" fill="#2e4c91"/>
+        </g>
+        <text x="444" y="80" font-size="12" fill="#c9d3ea" text-anchor="middle" font-family="Red Hat Text, sans-serif">Spring Boot</text>
+        <!-- DB -->
+        <ellipse cx="444" cy="372" rx="70" ry="9" fill="#081a40"/>
+        <path d="M384 282 V 352 A 60 16 0 0 0 504 352 V 282" fill="url(#g1)" stroke="#3d5ea8" stroke-width="1.5"/>
+        <path d="M384 317 A 60 16 0 0 0 504 317" fill="none" stroke="#3d5ea8" stroke-width="1.5"/>
+        <ellipse cx="444" cy="282" rx="60" ry="16" fill="#2b4c95" stroke="#4a6cb8" stroke-width="1.5"/>
+        <ellipse cx="430" cy="279" rx="26" ry="5" fill="#3e62ad"/>
+        <text x="444" y="345" font-size="12" fill="#c9d3ea" text-anchor="middle" font-family="Red Hat Text, sans-serif">MySQL</text>
+        <!-- 라벨 -->
+        <rect x="292" y="34" width="150" height="26" rx="13" fill="#132c66" stroke="#2a4483"/>
+        <text x="367" y="51" font-size="11.5" fill="#dfe6f6" text-anchor="middle" font-family="Red Hat Text, monospace">POST /api/payments</text>
+        <rect x="462" y="224" width="86" height="26" rx="13" fill="#132c66" stroke="#2a4483"/>
+        <text x="505" y="241" font-size="11.5" fill="#dfe6f6" text-anchor="middle" font-family="Red Hat Text, sans-serif">PAID ✓</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+#about .text p{margin:0 0 18px;max-width:640px}
+#about .text p:first-of-type{margin-top:22px}
+#about b{color:var(--ink)}
+.card-info{background:var(--panel);border-radius:16px;padding:28px;align-self:start}
+.card-info dl{margin:0;display:grid;gap:16px}
+.card-info dt{font-size:13.5px;color:var(--soft);margin-bottom:2px}
+.card-info dd{margin:0;font-weight:500}
+.card-info .pass{color:var(--accent);font-weight:600;font-size:14px;margin-left:6px}
+@media(max-width:860px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="band">
+  <div class="wrap">
+    <div class="text">
+      <h2>About me</h2>
+      <p>컴퓨터공학을 전공했고, 졸업 후 시간이 조금 지난 뒤 KH정보교육원에서 <b>HTML·CSS·JavaScript·React</b>와 <b>Java 17·Spring Boot·MySQL</b>을 처음부터 다시 쌓았습니다. 배운 걸 바로 써 보려고 수업과 함께 정보처리기사와 SQLD도 준비해 둘 다 합격했습니다.</p>
+      <p>4명이 함께 만든 <b>오빵도</b>에서는 장바구니·주문·결제·환불을 맡았습니다. 결제를 만들다 보니 성공하는 경우보다 실패하는 경우가 더 신경 쓰였습니다. 결제 도중 응답이 끊길 때, 새로고침으로 같은 요청이 두 번 올 때, 결제창을 닫고 나갈 때 각각 데이터가 어떻게 남아야 하는지 하나씩 정하고 코드로 옮겼습니다.</p>
+      <p>기능을 만들기 전에 <b>왜 필요한지, 누가 어떤 순서로 쓰는지</b>를 먼저 정리하는 편입니다. 그래서 요구사항이나 ERD처럼 흐름을 정리하는 문서 작업도 좋아합니다.</p>
+    </div>
+    <aside class="card-info" aria-label="기본 정보">
+      <dl>
+        <div><dt>학력</dt><dd>고려대학교 세종캠퍼스 컴퓨터융합소프트웨어학과 졸업</dd></div>
+        <div><dt>교육</dt><dd>KH정보교육원 (디지털컨버전스) React &amp; Spring 활용 풀스택 웹 개발자 양성과정</dd></div>
+        <div><dt>자격증</dt><dd>정보처리기사<span class="pass">합격</span></dd><dd>SQLD<span class="pass">합격</span></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/godhand0234">github.com/godhand0234</a></dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<style>
+#skills{background:var(--panel)}
+.groups{display:grid;gap:36px;margin-top:40px}
+.group h3{font-size:19px;margin-bottom:4px}
+.group .note{color:var(--soft);font-size:14.5px;margin:0 0 16px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px}
+.skill{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.skill b{font-family:var(--head);font-size:17px;display:block}
+.skill span{color:var(--soft);font-size:14.5px;line-height:1.5;display:block;margin-top:4px}
+.group.main .skill{border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+</style>
+<section id="skills" class="band">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">많이 써 본 순서대로 묶었습니다. 각 기술 옆에는 실제로 무엇을 해 봤는지 적었습니다.</p>
+    <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px}
+.pcard{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.pcard .cover{background:var(--navy);aspect-ratio:16/7;display:flex;align-items:center;justify-content:center}
+.pcard .cover svg{width:100%;height:100%;display:block}
+.pcard .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px;color:var(--soft)}
+.meta .kind{color:var(--accent);font-weight:600}
+.pcard h3{font-size:22px;margin:10px 0 6px}
+.pcard .sum{margin:0 0 14px;color:var(--soft)}
+.pcard .mine{font-size:15px;margin:0 0 10px}
+.pcard .mine b{color:var(--ink)}
+.pcard ul{margin:0 0 18px;padding-left:18px;font-size:15px}
+.pcard li{margin:4px 0}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.stack span{background:var(--panel);border-radius:6px;padding:3px 9px;font-size:13px}
+.plink{margin-top:16px;font-weight:600;font-size:15px;color:var(--accent);text-decoration:none;align-self:flex-start;padding:8px 0}
+.plink:hover{text-decoration:underline}
+@media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="portfolio" class="band">
+  <div class="wrap">
+    <h2>Portfolio</h2>
+    <p class="lead">팀 프로젝트 오빵도를 중심으로, 제가 직접 맡은 부분이 드러나도록 나눠서 정리했습니다.</p>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--navy);color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+#contact p{color:#c9d3ea;max-width:480px;margin:14px 0 0}
+.ways{display:grid;gap:12px}
+.way{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#122a62;border:1px solid #23407f;border-radius:14px;padding:16px 18px;flex-wrap:wrap}
+.way small{display:block;color:#9fb0d6;font-size:13.5px}
+.way strong{font-family:var(--head);font-size:18px;font-weight:500;overflow-wrap:anywhere}
+.way .btn{min-height:44px;padding:0 16px;font-size:15px}
+#copied{color:#ffd1e1;font-size:14px;min-height:20px;margin:2px 0 0}
+footer{background:var(--navy);color:#7f8fb6;font-size:13.5px;padding:0 max(5vw,16px) 28px}
+footer .wrap{border-top:1px solid #1d3570;padding-top:20px}
+@media(max-width:860px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band">
+  <div class="wrap">
+    <div>
+      <h2>Contact</h2>
+      <p>함께 일할 자리나 프로젝트에 대한 질문 모두 환영합니다. 메일로 연락 주시면 빠르게 답장드리겠습니다.</p>
+    </div>
+    <div class="ways">
+      <div class="way">
+        <div><small>Email</small><strong>godhand0234@gmail.com</strong></div>
+        <div style="display:flex;gap:8px">
+          <button class="btn ghost" id="copy" type="button">주소 복사</button>
+          <a class="btn main" href="mailto:godhand0234@gmail.com">메일 쓰기</a>
+        </div>
+      </div>
+      <div class="way">
+        <div><small>GitHub</small><strong>godhand0234</strong></div>
+        <a class="btn ghost" href="https://github.com/godhand0234">방문하기</a>
+      </div>
+      <p id="copied" role="status"></p>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 이홍직</div></footer>
+
+<script>
+{
+  const skills = [
+    { title: '주로 쓰는 기술', note: '팀 프로젝트에서 직접 기능을 만들며 가장 오래 붙잡고 있었던 것들입니다.', main: true, items: [
+      ['Java', '생성자 주입, record DTO, 예외 처리로 서비스 계층을 작성'],
+      ['Spring Boot', 'JPA, @Scheduled, TransactionTemplate으로 주문·결제 흐름 구현'],
+      ['MySQL', '16개 테이블 ERD 설계, JPQL 집계 쿼리, 비관적 락'],
+      ['React', '장바구니 → 주문서·결제 → 주문완료 3단계 화면, 토스 결제위젯 연동'],
+      ['JavaScript', 'Axios 인터셉터로 오류 응답 처리, 비동기 흐름 정리']
+    ]},
+    { title: '다룰 수 있는 기술', note: '화면을 만들거나 개발 환경을 꾸릴 때 무리 없이 쓰는 것들입니다.', items: [
+      ['HTML', '시맨틱 마크업, 접근성을 고려한 구조'],
+      ['CSS', 'Grid·Flex 반응형 레이아웃, 이 사이트도 직접 작성'],
+      ['Linux', '기본 명령어와 서버 환경 설정, Docker로 MySQL 실행']
+    ]},
+    { title: '전공에서 배운 언어', note: '전공 과목에서 사용했고, 기초 문법과 자료구조 수준으로 다뤄 봤습니다.', items: [
+      ['C', '포인터·메모리 구조를 이해하는 데 바탕이 된 언어'],
+      ['C++', '객체지향 개념을 처음 익힌 언어'],
+      ['Python', '배운 지 시간이 지나 다시 손에 익히는 중']
+    ]}
+  ];
+
+  const art = {
+    train: `<svg viewBox="0 0 400 175" aria-hidden="true"><path d="M0 132H400" stroke="#2a4483" stroke-width="3"/><path d="M0 142H400" stroke="#16306a" stroke-width="2" stroke-dasharray="14 10"/><path d="M60 128 V84 Q60 66 80 62 L270 58 Q320 58 342 92 L352 112 Q356 128 340 128Z" fill="#f2f5fb"/><path d="M60 112 H352 L356 128 H60Z" fill="#d6deef"/><path d="M276 66 Q312 66 330 94 L276 94Z" fill="#1b3672"/><rect x="86" y="74" width="34" height="22" rx="4" fill="#1b3672"/><rect x="132" y="74" width="34" height="22" rx="4" fill="#1b3672"/><rect x="178" y="74" width="34" height="22" rx="4" fill="#1b3672"/><rect x="224" y="74" width="34" height="22" rx="4" fill="#1b3672"/><path d="M60 104 H346" stroke="#e0115f" stroke-width="4"/><circle cx="110" cy="132" r="9" fill="#0b1f4b" stroke="#4a6cb8" stroke-width="3"/><circle cx="296" cy="132" r="9" fill="#0b1f4b" stroke="#4a6cb8" stroke-width="3"/><ellipse cx="192" cy="40" rx="30" ry="15" fill="#f0b37a"/><ellipse cx="192" cy="37" rx="30" ry="12" fill="#f6c590"/><path d="M174 34 q6 -6 12 0 M190 32 q6 -6 12 0" stroke="#d98d4f" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>`,
+    pay: `<svg viewBox="0 0 400 175" aria-hidden="true"><rect x="30" y="58" width="92" height="56" rx="10" fill="#f2f5fb"/><text x="76" y="91" font-size="13" font-weight="700" fill="#0b1f4b" text-anchor="middle" font-family="Pretendard,sans-serif">금액 검증</text><rect x="154" y="58" width="92" height="56" rx="10" fill="#1b3672" stroke="#4a6cb8"/><text x="200" y="91" font-size="12.5" font-weight="700" fill="#fff" text-anchor="middle" font-family="Red Hat Text,sans-serif">APPROVING</text><rect x="278" y="58" width="92" height="56" rx="10" fill="#e0115f"/><text x="324" y="91" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Red Hat Text,sans-serif">PAID</text><path d="M122 86 H150 M246 86 H274" stroke="#8fb0ff" stroke-width="2.5"/><path d="M146 80 L154 86 L146 92 M270 80 L278 86 L270 92" fill="none" stroke="#8fb0ff" stroke-width="2.5"/><path d="M200 114 V140 H324 V118" fill="none" stroke="#8fb0ff" stroke-width="2" stroke-dasharray="5 5"/><text x="262" y="158" font-size="11.5" fill="#c9d3ea" text-anchor="middle" font-family="Pretendard,sans-serif">응답이 끊기면 1분마다 다시 확인</text></svg>`,
+    doc: `<svg viewBox="0 0 400 175" aria-hidden="true"><rect x="58" y="26" width="118" height="132" rx="8" fill="#f2f5fb"/><rect x="72" y="42" width="70" height="8" rx="4" fill="#0b1f4b"/><rect x="72" y="60" width="90" height="5" rx="2.5" fill="#b9c5de"/><rect x="72" y="72" width="80" height="5" rx="2.5" fill="#b9c5de"/><rect x="72" y="84" width="88" height="5" rx="2.5" fill="#b9c5de"/><rect x="72" y="104" width="90" height="38" rx="4" fill="#dfe6f4"/><path d="M72 117 H162 M72 129 H162 M102 104 V142" stroke="#b9c5de"/><rect x="214" y="40" width="64" height="36" rx="6" fill="#1b3672" stroke="#4a6cb8"/><rect x="306" y="40" width="64" height="36" rx="6" fill="#1b3672" stroke="#4a6cb8"/><rect x="260" y="112" width="64" height="36" rx="6" fill="#e0115f"/><path d="M278 58 H306 M246 76 V96 H292 V112 M338 76 V96 H292" fill="none" stroke="#8fb0ff" stroke-width="2"/><text x="292" y="135" font-size="12" font-weight="700" fill="#fff" text-anchor="middle" font-family="Red Hat Text,sans-serif">orders</text></svg>`,
+    site: `<svg viewBox="0 0 400 175" aria-hidden="true"><rect x="70" y="24" width="260" height="136" rx="10" fill="#f2f5fb"/><rect x="70" y="24" width="260" height="22" rx="10" fill="#d6deef"/><rect x="70" y="36" width="260" height="10" fill="#d6deef"/><circle cx="86" cy="35" r="4" fill="#e0115f"/><circle cx="99" cy="35" r="4" fill="#b9c5de"/><circle cx="112" cy="35" r="4" fill="#b9c5de"/><rect x="70" y="46" width="260" height="50" fill="#0b1f4b"/><rect x="86" y="60" width="96" height="8" rx="4" fill="#fff"/><rect x="86" y="74" width="64" height="6" rx="3" fill="#8fa4d4"/><rect x="250" y="56" width="62" height="30" rx="6" fill="#1b3672"/><rect x="86" y="108" width="108" height="40" rx="6" fill="#fff" stroke="#d6deef"/><rect x="206" y="108" width="108" height="40" rx="6" fill="#fff" stroke="#d6deef"/><rect x="96" y="118" width="50" height="6" rx="3" fill="#e0115f"/><rect x="216" y="118" width="50" height="6" rx="3" fill="#e0115f"/></svg>`
+  };
+
+  const projects = [
+    { art: 'train', kind: '팀 프로젝트 · 4인', period: '2026.11 – 2026.12', title: '오빵도 OBBangDo',
+      sum: '지방 빵집의 빵을 KTX로 당일 서울역까지 보내는 회차제 주문 웹사이트입니다.',
+      mine: '장바구니 · 주문 · 결제 · 취소·환불 (C 파트)',
+      points: ['회차 마감 때 주문 수량이 최소 수량에 못 미치면 불발 처리 후 자동 일괄 환불', '주문 상태 6단계와 서울역 QR 픽업까지 이어지는 흐름', '파트별 패키지를 나눠 4명이 만든 코드를 충돌 없이 통합'],
+      stack: ['React', 'Spring Boot', 'JPA', 'MySQL', 'Toss Payments'] },
+    { art: 'pay', kind: '오빵도 · 담당 파트', period: '2026.12', title: '주문·결제 모듈',
+      sum: '돈이 오가는 부분이라 실패하는 경우부터 먼저 설계했습니다.',
+      mine: '백엔드 · 프론트 결제 화면 전체',
+      points: ['결제창 금액을 서버가 계산한 주문 금액과 비교한 뒤에만 승인', '승인 직전 APPROVING을 기록하고, 결과를 모르는 결제는 스케줄러가 토스에 다시 조회', '멱등 키로 중복 승인·중복 환불을 막고, 환불은 단계마다 나눠 커밋'],
+      stack: ['Spring Boot', '@Scheduled', 'TransactionTemplate', 'Toss API', 'React'] },
+    { art: 'doc', kind: '오빵도 · 기획·설계', period: '2026.12', title: '기획서와 설계 문서',
+      sum: '구현한 코드를 기준으로 서비스 전체를 문서로 다시 정리했습니다.',
+      mine: '기획서 작성 · 발표 화면 스토리보드',
+      points: ['기능 18개·비기능 6개 요구사항 정의서와 유스케이스', '고객·관리자 화면 5개 와이어프레임', '테이블 16개 ERD와 주문 상태 흐름, 결제 승인 흐름도'],
+      stack: ['요구사항 정의', 'ERD', '유스케이스', 'PowerPoint'] },
+    { art: 'site', kind: '개인 프로젝트', period: '2026.12', title: '포트폴리오 사이트',
+      sum: '지금 보고 계신 이 사이트입니다.',
+      mine: '디자인 · 퍼블리싱',
+      points: ['라이브러리 없이 HTML·CSS·JavaScript로 작성', '휴대폰부터 데스크톱까지 맞춘 반응형 레이아웃', '시스템 설정에 따라 라이트·다크 테마 자동 전환'],
+      stack: ['HTML', 'CSS', 'JavaScript'] }
+  ];
+
+  document.getElementById('groups').innerHTML = skills.map(g => `
+    <div class="group${g.main ? ' main' : ''}">
+      <h3>${g.title}</h3>
+      <p class="note">${g.note}</p>
+      <div class="chips">${g.items.map(([n, d]) => `<div class="skill"><b>${n}</b><span>${d}</span></div>`).join('')}</div>
+    </div>`).join('');
+
+  document.getElementById('cards').innerHTML = projects.map(p => `
+    <article class="pcard">
+      <div class="cover">${art[p.art]}</div>
+      <div class="body">
+        <div class="meta"><span class="kind">${p.kind}</span><span>${p.period}</span></div>
+        <h3>${p.title}</h3>
+        <p class="sum">${p.sum}</p>
+        <p class="mine"><b>맡은 일</b> · ${p.mine}</p>
+        <ul>${p.points.map(x => `<li>${x}</li>`).join('')}</ul>
+        <div class="stack">${p.stack.map(s => `<span>${s}</span>`).join('')}</div>
+        <a class="plink" href="https://github.com/godhand0234">GitHub에서 보기 →</a>
+      </div>
+    </article>`).join('');
+
+  const copyBtn = document.getElementById('copy');
+  const msg = document.getElementById('copied');
+  copyBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('godhand0234@gmail.com');
+      msg.textContent = '메일 주소를 복사했어요.';
+    } catch (e) {
+      msg.textContent = '복사가 안 되면 위 주소를 직접 선택해 주세요.';
+    }
+  });
+}
+</script>
+</body>
+</html>
